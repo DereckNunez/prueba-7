@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>prueba</title>
+    <link rel="stylessheet" href="style.css">
+
+
+</head>
+    
+<body>
+
+    <h1>¿Vamos al gym hacer pierna juntos?</h1>
+
+    <p id="Texto" style="display: none;">Sabria que hibas a decir que si, soy el mejor coach</p>
+
+
+    <button onclick="mostrarOcultarTexto()" id="Si" class="button">SI</button>
+
+   
+        <script>
+              function mostrarOcultarTexto(){
+                 var texto = document.getElementById("Texto","img" )
+                    if (texto.style.display === "none"){
+                        texto.style.display = "block";
+                    } else {
+                       texto.style.display = "none";
+                      }
+                }
+        </script>
+
+    <button onclick="moveBy()" style="position: none;"      class="button" id="No">NO</button>  
+     
+    <script>
+        function moveBy(x: random, y: random) avoid ( +1 overload):{
+            var no = document.getElementById("No")
+            if (no.style.position == "none"){
+                no.style.position = "block";
+
+            } else {
+                no.style.display = "none";
+            }
+        }
+
+
+    </script>
+
+    </div>
+
+    <img src="pollo fuerte.avif" alt="pollo fuerte">
+</body>
+</html>
+
+<!--CSS-->
+ <style>
+    body{
+        background-color: grey;
+    }
+
+    h1{
+        color: aliceblue;
+        position: absolute;
+        top: 200px;
+        left: 280px;
+        width: 300px;
+
+
+    }
+    #No{
+        color: brown;
+        position: absolute;
+        top: 400px;
+        left: 500px;
+        width: 100px;
+
+    }
+    #No:hover{
+        background: white;
+        cursor: pointer;
+
+    }
+
+    .button{
+        background: black;
+        display: initial;
+        padding: 12px;
+        color: #ffffff;
+        border-radius: 2px;
+        font-weight: bold;
+    }
+    
+    #Si{
+        color: blue;
+        position: absolute;
+        top: 400px;
+        left: 250px;
+        width: 50px;
+        border-radius: 2px;
+        padding: 12px;
+    }
+
+    #Texto{
+        position: absolute;
+        top: 450px;
+        left:250px;
+
+    }
+
+    img{
+        position: absolute;
+        top: 500;
+        left: 200px;
+        width: 150px;
+    }
+
+
+    </style>
+
